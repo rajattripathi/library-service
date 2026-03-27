@@ -1,0 +1,69 @@
+# ── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+ENV/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ── Alembic ─────────────────────────────────────────────────────────────────
+# Keep migrations; ignore local SQLite dbs that may be created during dev
+*.db
+*.sqlite3
+
+# ── Environment & secrets ────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Node / Next.js ──────────────────────────────────────────────────────────
+node_modules/
+.next/
+out/
+.cache/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+*.tsbuildinfo
+
+# ── Playwright / e2e ────────────────────────────────────────────────────────
+e2e/test-results/
+e2e/playwright-report/
+e2e/.auth/
+
+# ── Docker ──────────────────────────────────────────────────────────────────
+# (docker-compose overrides with local secrets)
+docker-compose.override.yml
+
+# ── OS ──────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDEs ────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Logs ────────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Coverage ────────────────────────────────────────────────────────────────
+.coverage
+htmlcov/
+coverage.xml
+.pytest_cache/
